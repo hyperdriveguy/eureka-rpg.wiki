@@ -1,5 +1,8 @@
 # How Tiled Map Objects are stored
 
+Tiled objects are *named tuples*.
+
+Example Tiled Objects:
 ```python
 [
     TiledObject(
